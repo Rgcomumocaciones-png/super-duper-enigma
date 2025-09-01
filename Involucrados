@@ -1,0 +1,17 @@
+rgcomunica
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-08-31 18:06 -0600
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0082s latency).
+Other addresses for localhost (not scanned): ::1
+All 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap done: 1 IP address (1 host up) scanned in 1.53 seconds
+~ $* ID: 4 SSID: "Rgcomunicaciones_6G" 
+
+
+
+PROVIDER-NAME: null BSSID: null FQDN: null HOME-PROVIDER-NETWORK: false PRIO: 0 HIDDEN: false PMF: true Carrierld: -1 Subscriptionld: -1 SubscriptionGroup: null Currently Connected: true
+User Selected: false Network Selection Status NETWORK_SELECTION_ENABLED connect choice: "Rgcominicaciones_2.4G"WPA_PSK connect choice rssi: -35 has EverConnected: true has NeverDetected CaptivePortal: true mCandidateSecurityParams: Security Param
+eters:
+* ID: 4 SSID: "Rgcomunicaciones_6G" PROVIDER-NAME: null BSSID: null FQDN: null HOME-PROVIDER-NETWORK: false PRIO: 0 HIDDEN: false PMF: true Carrierld: -1 Subscriptionld: -1 SubscriptionGroup: null Currently Connected: true User Selected: false Network Selection Status NETWORK_SELECTION_ENABLED connect choice: "Rgcominicaciones_2.4G"WPA_PSK connect choice rssi: -35 has EverConnected: true has NeverDetected CaptivePortal: true mCandidateSecurityParams: Security Parameters:
